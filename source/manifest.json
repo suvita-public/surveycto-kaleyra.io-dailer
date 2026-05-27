@@ -1,0 +1,8 @@
+{
+	"name" : "Kaleyra.io Dialer",
+	"author" : "Vinoj Raj",
+	"version": "0.0.3",
+	"supportedFieldTypes": ["text"],
+	"hideDefaultRequiredMessage": false,
+	"hideDefaultConstraintMessage": false
+}
