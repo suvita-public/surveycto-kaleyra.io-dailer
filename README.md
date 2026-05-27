@@ -2,7 +2,7 @@
 
 > A SurveyCTO field plug-in that initiates Kaleyra.io click-to-call from within a SurveyCTO form, connecting the surveyor and respondent through a masked bridge call.
 
-[![Download now](extras/download-button.png)](https://github.com/suvita-public/surveycto-kaleyra.io-dailer/raw/master/kaleyra.io-dailer.fieldplugin.zip)
+[![Download now](extras/download-button.png)](https://github.com/suvita-public/surveycto-kaleyra.io-dailer/raw/main/kaleyra.io-dailer.fieldplugin.zip)
 
 ![Kaleyra.io Dialer plug-in UI showing surveyor and respondent numbers with a Dial button](extras/Kaleyra.io-Call.png)
 
